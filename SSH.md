@@ -1,7 +1,7 @@
 ```bash
 
 SSH
-///$ ssh-keygen -t rsa -b 4096 -C "nyeinhsu.wai@mm-digital-solutions.com"
+///$ ssh-keygen -t rsa -b 4096 -C "mygmail.com"
 ///to generate ssh key
 ssh-keygen -t rsa -b 2048 -m PEM
 (db raver န
